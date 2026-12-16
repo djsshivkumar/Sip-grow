@@ -1,0 +1,6 @@
+{
+  "name": "RupeeGrow",
+  "description": "Material 3 SIP & Lump Sum investment calculator with Indian Rupee (Lakhs/Crores) formatting, yearly step-up SIP, annual compounding charts, breakdown tables, PDF export, and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

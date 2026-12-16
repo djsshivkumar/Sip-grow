@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">RupeeGrow</string>
+    <string name="tab_sip">SIP Calculator</string>
+    <string name="tab_lumpsum">Lump Sum Calculator</string>
+    <string name="compounding_badge">Annual Compounding</string>
+    <string name="dark_mode_toggle_desc">Toggle dark mode</string>
+    <string name="monthly_investment_label">Monthly SIP Amount</string>
+    <string name="lumpsum_investment_label">Lump Sum Investment</string>
+    <string name="expected_return_label">Expected Annual Return Rate</string>
+    <string name="time_period_label">Time Period</string>
+    <string name="unit_years">Years</string>
+    <string name="unit_months">Months</string>
+    <string name="step_up_title">Yearly Step-Up SIP</string>
+    <string name="step_up_subtitle">Increase your SIP automatically every year</string>
+    <string name="step_up_rate_label">Annual Step-Up (%)</string>
+    <string name="step_up_amount_label">Annual Step-Up (₹)</string>
+    <string name="total_invested">Total Invested Amount</string>
+    <string name="estimated_returns">Estimated Returns</string>
+    <string name="total_maturity_value">Total Maturity Value</string>
+    <string name="chart_allocation_title">Investment vs. Returns</string>
+    <string name="chart_growth_title">Wealth Growth Over Time</string>
+    <string name="table_breakdown_title">Year-by-Year Growth Schedule</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="share_whatsapp">Share on WhatsApp</string>
+    <string name="share_report_title">Share Investment Report</string>
+    <string name="pdf_share_error">Could not generate or share PDF report.</string>
+    <string name="whatsapp_share_error">Could not open share dialog.</string>
+</resources>
